@@ -1,0 +1,1 @@
+RADIO BROSKI para Android. La app consulta Radio-Browser para mostrar emisoras de Colombia, México, Brasil, Argentina y Estados Unidos. Requiere conexión a internet. El APK de depuración se genera mediante GitHub Actions y se publica como artefacto cuando la compilación termina correctamente.

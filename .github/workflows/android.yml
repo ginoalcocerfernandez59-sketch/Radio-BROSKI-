@@ -1,4 +1,4 @@
-name: Build RADIO BROSKI APK
+name: Build RADIO DESMADRE APK
 on:
   push:
     branches: [main]
@@ -30,7 +30,7 @@ jobs:
       - name: Publish APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: RADIO-BROSKI-APK
+          name: RADIO-DESMADRE-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14

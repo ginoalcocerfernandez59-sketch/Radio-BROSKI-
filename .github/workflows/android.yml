@@ -21,6 +21,8 @@ jobs:
         run: npm install
       - name: Create Android project
         run: npx cap add android
+      - name: Allow radio streams over HTTP on Android
+        run: sed -i 's/<application/<application android:usesCleartextTraffic="true"/' android/app/src/main/AndroidManifest.xml
       - name: Sync web assets
         run: npx cap sync android
       - name: Build APK

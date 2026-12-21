@@ -1,4 +1,4 @@
-const CACHE = 'radio-broski-v1';
+const CACHE = 'radio-desmadre-v1';
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(['./','./manifest.webmanifest','./icon-192.svg','./icon-512.svg'])));
   self.skipWaiting();
